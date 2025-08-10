@@ -1,0 +1,56 @@
+#id1,#id2,#id3 {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+.signals {
+    height: 400px;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+    border: 2px solid black;
+    background-color: black;
+    position: absolute;
+    left: 600px;
+    top: 200px;
+}
+#id1 {
+    background-color: rgba(212, 39, 39,0.25);
+    animation: color 3s ease 1s 1 normal;
+}
+@keyframes color{
+    from {
+        background-color: rgba(212, 39, 39,0.25);;
+    }
+    to {
+        background-color: red;
+    }
+}
+#id2 {
+    background-color: rgba(195, 203, 42,0.25);
+    animation: color2 3s ease 4s 1 normal;
+}
+@keyframes color2{
+    from {
+        background-color: rgba(195, 203, 42,0.25);;
+    }
+    to {
+        background-color: rgba(211, 214, 45, 0.873);
+    }
+}
+#id3 {
+    background-color: rgba(47, 212, 35,0.25);
+    animation: color3 3s ease 7s 1 normal;
+}
+@keyframes color3{
+    from {
+        background-color: rgba(47, 212, 35,0.25);;
+    }
+    to {
+        background-color: rgb(15, 219, 22);
+    }
+}
